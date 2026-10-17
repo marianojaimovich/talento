@@ -6,6 +6,15 @@
 /*clase 6 fontawesome iconos box model*/
 /* zindex solapar*/
 
+@media screen and (max-width: 768px) 
+/* media query */ {
+  .tarjeta_producto {
+    width: 100%;
+    margin: 10px 0;
+  }
+}
+
+
 * {
 margin:  0;
 padding:  0;
@@ -81,7 +90,7 @@ body {
     left: 0px;
 }   
 
-.menu {
+.menu ul{
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -89,17 +98,17 @@ body {
     gap: 20px;
 }
 
+.navbar {background-color:rgb(231, 237, 238);
+width: 1280px;
+/*revisar*/
+justify-content: space-between;
+padding: 20px 80px;
+}
+
 .navbar li{
     list-style: none;
     padding 0px 20px;
 
-}
-
-.navbar a{
-    text-decoration: none;
-    font-size: 1rem;
-    font-weight: 600;
-    color:black;
 }
 
 .navbar a{

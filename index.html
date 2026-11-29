@@ -39,7 +39,7 @@
             <button> Ver más</button>
             <!-- <input type="button" value="Ver más" -->
         </section>
-    
+        <div id="contenedor-productos"></div>
         <section class="hero">
             <div class="hero-content">
                 <h4>Hace el cambio que necesitas</h4>
@@ -53,8 +53,17 @@
     <section><!-- UNA SECCION --></section>
     <article><!-- CONTENIDO INDEPENDIENTE --></article>
     <aside><!-- CONTENIDO ADICIONAL --></aside>
-    <footer><!-- PIE DE PAGINA --> 
     
-    </footer>  
+    <!-- TOAST -->
+    <div id="toast" class="toast-custom">
+        <span id="toastMensaje"></span>
+        <button> X </button>    
+    </div>
+    
+        <footer><!-- PIE DE PAGINA -->       
+    </footer>
+  
+<script src="script.js"></script>
+<button onclick="mostrarToast('¡Producto guardado con éxito!')">Probar Toast</button>
 </body>
 </html>
